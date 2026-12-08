@@ -64,7 +64,7 @@ jobs:
       # download must not fail the job; the next step handles the missing file.
       - name: Download scan verdicts
         continue-on-error: true
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: scan-verdicts
           run-id: ${{ github.event.workflow_run.id }}
